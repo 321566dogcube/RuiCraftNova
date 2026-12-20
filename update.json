@@ -1,16 +1,16 @@
 {
-  "versionName": "2.9.14",
-  "versionCode": 42,
+  "versionName": "2.9.15",
+  "versionCode": 43,
   "publishedAt": "2026-12-20",
   "notes": [
-    "正版账号登录：设置 → 账号 点「使用 Microsoft 账号登录（正版）」，在微软官方页面登录后自动完成 Xbox Live 与 Minecraft 正版验证",
-    "正版角色名、UUID、XUID 写入账号，启动自动带正版令牌参数（user_type=msa），可进入正版服务器",
-    "账号卡片显示「正版」徽标与真实皮肤头像，支持随时重新登录或退出正版切回离线账号",
-    "正版令牌到期自动续期；续不上时启动前明确提示重新登录，不会带着失效令牌进游戏",
-    "未购买游戏 / 还没建角色名 / 没有 Xbox 账户 / 未成年账号限制等错误都有中文提示"
+    "模组加载器来了：资源库版本页切到「Fabric」或「Quilt」，点一下版本就装好「原版底座 + 最新稳定加载器」，装完直接启动",
+    "加载器版本自动继承原版的运行库、声音和贴图资源、客户端主包，不用重复下载；兼容判断按真实 MC 版本走",
+    "已装的 Fabric / Quilt 发现新加载器时，首页和版本行会出现黄色「更新 x.y.z」按钮，一键升级，mods 和存档原样保留",
+    "资源库里模组和整合包的筛选跟着当前版本的加载器走，Fabric 版只显示 Fabric 内容，Quilt 版只显示 Quilt 内容",
+    "加载器运行库下载失败不会切记录，旧版本照常能启动；启动页体检新增「加载器」一项，装没装好一眼看清"
   ],
-  "apkUrl": "https://aka.doubaocdn.com/s/CP8jaPtsJD",
-  "sha256": "c470b9bcb1a94dd2803cb19cf046edd9bfbeae4f2c1581c3f10f86cd1673c5e1",
-  "sizeBytes": 66591741,
+  "apkUrl": "https://aka.doubaocdn.com/s/Ony33OcQsU",
+  "sha256": "5d7567509df60a5de82d4c8c8aafed3b719ba185647f0c858b7794019f86d072",
+  "sizeBytes": 66969026,
   "force": false
 }
