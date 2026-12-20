@@ -1,16 +1,16 @@
 {
-  "versionName": "2.9.20",
-  "versionCode": 48,
+  "versionName": "2.9.21",
+  "versionCode": 49,
   "publishedAt": "2026-12-21",
   "notes": [
-    "高版本支持：Minecraft Java 版 1.17、1.18、1.19、1.20.4 等版本现可在自研 Nova 内核中启动，自动匹配 Java 17 运行时",
-    "1.20.5、1.21.x（最高 1.21.x）自动切换到 Java 21 运行时，并启用 OpenGL 3.2（GLES 3）渲染路径，首次启动会自动下载约 27 MB 的 Java 运行时并显示进度",
-    "版本兼容性校验升级：可识别版本 JSON 中的 javaVersion / lwjglVersion，1.17~1.21.x 放行，超出当前能力的 Java 25 / LWJGL 3.4 / 26.x 版本会给出中文原因提示",
-    "跨 Java 版本启动更稳定：退出游戏时会清理内核进程，避免旧 JVM 复用；高版本自动回落到适配的 GL4ES ES3 渲染环境",
-    "版本 2.9.20 / versionCode 48，可直接覆盖安装旧版，发布后检测通道立刻可见"
+    "启动游戏不再展示运行日志：旧的 NOVA ENGINE 日志页已移除，点下「启动游戏」直接进入全屏启动动画",
+    "内核页彻底关闭日志界面：没有日志面板、日志悬浮球、复制日志按钮，启动全程只播放启动动画，等游戏第一帧上屏后自动收起",
+    "启动失败只显示简洁的中文原因与「重试启动 / 导出诊断 / 退出」按钮，不铺原始日志；正常退出游戏直接回到启动器",
+    "启动动画保留极光星环 / 极简流光两种风格并跟随主题皮肤，首次运行高版本下载 Java 运行时仍显示百分比进度",
+    "版本 2.9.21 / versionCode 49，可直接覆盖安装旧版，发布后检测通道立刻可见"
   ],
-  "apkUrl": "https://aka.doubaocdn.com/s/psCFf9S9tx",
-  "sha256": "9c4a2900dfc217764b354943bebb6e7a6c706002baaf9399d57ebf865ef9b3bd",
-  "sizeBytes": 66968558,
+  "apkUrl": "https://aka.doubaocdn.com/s/YIujWzNBBx",
+  "sha256": "cddfc1dd6f464f1ee6f8f32eab0e71ce5254376130ee0118c226dbd932abd7f6",
+  "sizeBytes": 66922046,
   "force": false
 }
