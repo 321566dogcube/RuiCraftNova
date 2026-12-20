@@ -1,16 +1,16 @@
 {
-  "versionName": "2.9.13",
-  "versionCode": 41,
+  "versionName": "2.9.14",
+  "versionCode": 42,
   "publishedAt": "2026-12-20",
   "notes": [
-    "更新弹窗：检测到新版本自动弹出，展示版本号与更新内容，可「立即更新」或「稍后再说」",
-    "每次打开启动器都检查更新，发版后第一次打开就能检测到，刚发布立刻弹出",
-    "更新检测双通道：直连 / jsDelivr / 代理并发竞速，另走 commits 最新提交通道绕开 CDN 缓存，最迟 8 秒出结果",
-    "下载完成自动拉起系统安装器；缺「安装未知应用」权限时引导去设置，返回后自动继续",
-    "安装包 SHA-256 校验通过才允许安装，下载失败可重试；设置页新增「检查更新」"
+    "正版账号登录：设置 → 账号 点「使用 Microsoft 账号登录（正版）」，在微软官方页面登录后自动完成 Xbox Live 与 Minecraft 正版验证",
+    "正版角色名、UUID、XUID 写入账号，启动自动带正版令牌参数（user_type=msa），可进入正版服务器",
+    "账号卡片显示「正版」徽标与真实皮肤头像，支持随时重新登录或退出正版切回离线账号",
+    "正版令牌到期自动续期；续不上时启动前明确提示重新登录，不会带着失效令牌进游戏",
+    "未购买游戏 / 还没建角色名 / 没有 Xbox 账户 / 未成年账号限制等错误都有中文提示"
   ],
-  "apkUrl": "https://aka.doubaocdn.com/s/2fVUjbMSl1",
-  "sha256": "14745aa56600aebb6c43b1a0e1f21f63420d4dcb80d0a653fa05f4c35f3c1657",
-  "sizeBytes": 66647176,
+  "apkUrl": "https://aka.doubaocdn.com/s/CP8jaPtsJD",
+  "sha256": "c470b9bcb1a94dd2803cb19cf046edd9bfbeae4f2c1581c3f10f86cd1673c5e1",
+  "sizeBytes": 66591741,
   "force": false
 }
