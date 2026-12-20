@@ -1,16 +1,16 @@
 {
-  "versionName": "2.9.19",
-  "versionCode": 47,
+  "versionName": "2.9.20",
+  "versionCode": 48,
   "publishedAt": "2026-12-21",
   "notes": [
-    "新增联机页：左侧功能栏在「下载」下方、「设置」上方加入「联机」，五个页签依次为首页 / 资源 / 下载 / 联机 / 设置",
-    "服务器直连：输入域名、IP 或带端口地址即可一键启动并进服，也能识别好友发来的 NOVA- 邀请口令，支持备注名与一键复制口令",
-    "同 Wi-Fi 局域网联机：自动发现原版「对局域网开放」的世界，点一下直接进入房主房间，也可随时停止或重新扫描",
-    "收藏与最近联机：收藏常用服务器、自动记录最近连接，下次点一下「进入」就能再次进服",
-    "版本 2.9.19 / versionCode 47，可直接覆盖安装旧版，发布后检测通道立刻可见"
+    "高版本支持：Minecraft Java 版 1.17、1.18、1.19、1.20.4 等版本现可在自研 Nova 内核中启动，自动匹配 Java 17 运行时",
+    "1.20.5、1.21.x（最高 1.21.x）自动切换到 Java 21 运行时，并启用 OpenGL 3.2（GLES 3）渲染路径，首次启动会自动下载约 27 MB 的 Java 运行时并显示进度",
+    "版本兼容性校验升级：可识别版本 JSON 中的 javaVersion / lwjglVersion，1.17~1.21.x 放行，超出当前能力的 Java 25 / LWJGL 3.4 / 26.x 版本会给出中文原因提示",
+    "跨 Java 版本启动更稳定：退出游戏时会清理内核进程，避免旧 JVM 复用；高版本自动回落到适配的 GL4ES ES3 渲染环境",
+    "版本 2.9.20 / versionCode 48，可直接覆盖安装旧版，发布后检测通道立刻可见"
   ],
-  "apkUrl": "https://aka.doubaocdn.com/s/W4FbNQb0Vf",
-  "sha256": "d14fb2d6bf9ca161a0b398b81ec352a5a117fcc15c160968e8faee7d1164c3aa",
-  "sizeBytes": 66856913,
+  "apkUrl": "https://aka.doubaocdn.com/s/psCFf9S9tx",
+  "sha256": "9c4a2900dfc217764b354943bebb6e7a6c706002baaf9399d57ebf865ef9b3bd",
+  "sizeBytes": 66968558,
   "force": false
 }
