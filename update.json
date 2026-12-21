@@ -1,16 +1,17 @@
 {
-  "versionName": "2.9.25",
-  "versionCode": 53,
+  "versionName": "2.9.26",
+  "versionCode": 54,
   "publishedAt": "2026-12-21",
   "notes": [
-    "修复聊天输入框展开输入法后，游戏内 HUD 操作按钮与顶部聊天输入条整体上移的问题",
-    "窗口软键盘模式改为 SOFT_INPUT_ADJUST_NOTHING，输入法以浮层覆盖底部，不再压缩游戏画面",
-    "HUD 移除 imePadding，按钮坐标始终按完整屏幕尺寸计算，输入文字、输入法展开或收起时按钮和输入条保持原位",
-    "新增回归测试锁定窗口模式与 HUD 容器，全量 36 个套件 / 212 例测试全部通过",
-    "版本 2.9.25 / versionCode 53，可直接覆盖安装旧版，发布后检测通道立刻可见"
+    "新增游戏助手：进入《我的世界》出帧后，左上角出现贴边把手，轻点或向右/向下滑动展开面板",
+    "实时显示当前 FPS、状态评级、帧耗时、屏幕刷新率、已运行时间与最近 32 次采样的 FPS 曲线",
+    "快捷功能：F3 调试、F5 切换视角、F2 截图、F1 隐藏界面、Tab 玩家列表、聊天、指令、背包、暂停",
+    "实时帧率由自研 GLFW 在 swapBuffers 中每 500ms 窗口统计并原子写入 engine-native.log.live，游戏退出自动清理",
+    "游戏助手独立于 HUD 缩放/透明度与自定义布局，收起后不遮挡游戏按键；聊天/指令会自动收起助手",
+    "全量 38 个套件 / 219 例测试全部通过；版本 2.9.26 / versionCode 54，可直接覆盖安装，发布后检测通道立刻可见"
   ],
-  "apkUrl": "https://aka.doubaocdn.com/s/LkeeDQm7s0",
-  "sha256": "ff9bad2f472c78651994dad53f7b13804c8e4b0044ee8c945b5a03bfeed8523e",
-  "sizeBytes": 67009446,
+  "apkUrl": "https://aka.doubaocdn.com/s/cyFWA6GamD",
+  "sha256": "20315be9752740b4169b77ad38c34c44806ef7e626cc3942f6f9227848ab2ab4",
+  "sizeBytes": 67057558,
   "force": false
 }
