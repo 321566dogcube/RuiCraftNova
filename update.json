@@ -1,18 +1,16 @@
 {
-  "versionName": "2.9.24",
-  "versionCode": 52,
+  "versionName": "2.9.25",
+  "versionCode": 53,
   "publishedAt": "2026-12-21",
   "notes": [
-    "自研游戏启动内核升级至 Nova Kernel 2.0：启动更快、游戏帧率更稳",
-    "启动加速：图形原生库与内置 JRE 准备和画面就绪并行进行，去掉启动链里固定的 250ms 等待；启动计划生成移到后台线程，启动动画不卡顿",
-    "JVM 统一调优：堆预热（初始堆按最大堆约 55%，512~1536MB）、统一 SerialGC 并剔除版本 json/加载器自带的 G1/ZGC/旧 -Xmx 冲突参数；关闭显式 GC、收紧堆回缩阈值、扩大整数缓存，高版本额外限制并行编译线程",
-    "流畅度：glfwSwapInterval 真正调用 eglSwapInterval（游戏里的垂直同步开关生效）；按屏幕刷新率（30~240Hz）做绝对时间帧调度兜底，EGL 已按 vsync 阻塞时零额外等待；渲染线程尝试提升到 nice -8 调度优先级",
-    "触控/按键事件转发去掉逐条同步写日志的开销，降低输入到画面的延迟",
-    "设置 → 引擎页显示 Nova Kernel 2.0 与上次运行采样（首帧耗时 / 平均 FPS / 最大帧耗时），诊断导出同步记录",
-    "版本 2.9.24 / versionCode 52，可直接覆盖安装旧版，发布后检测通道立刻可见"
+    "修复聊天输入框展开输入法后，游戏内 HUD 操作按钮与顶部聊天输入条整体上移的问题",
+    "窗口软键盘模式改为 SOFT_INPUT_ADJUST_NOTHING，输入法以浮层覆盖底部，不再压缩游戏画面",
+    "HUD 移除 imePadding，按钮坐标始终按完整屏幕尺寸计算，输入文字、输入法展开或收起时按钮和输入条保持原位",
+    "新增回归测试锁定窗口模式与 HUD 容器，全量 36 个套件 / 212 例测试全部通过",
+    "版本 2.9.25 / versionCode 53，可直接覆盖安装旧版，发布后检测通道立刻可见"
   ],
-  "apkUrl": "https://aka.doubaocdn.com/s/QVjpGTUjAy",
-  "sha256": "194151399336906b0919825aa9e385c6c15641a8ac184bed92009e137c9477a0",
-  "sizeBytes": 67028060,
+  "apkUrl": "https://aka.doubaocdn.com/s/LkeeDQm7s0",
+  "sha256": "ff9bad2f472c78651994dad53f7b13804c8e4b0044ee8c945b5a03bfeed8523e",
+  "sizeBytes": 67009446,
   "force": false
 }
