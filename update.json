@@ -1,18 +1,18 @@
 {
-  "versionName": "2.9.29",
-  "versionCode": 57,
+  "versionName": "2.9.30",
+  "versionCode": 58,
   "publishedAt": "2026-12-21",
   "notes": [
-    "全面优化：移除 Application 抢跑解压线程，冷启动只保留 LaunchIntro 唯一启动动画，去掉叠加的第二层 Splash",
-    "数据可靠性升级：设置/版本列表等存档改为临时文件 + .bak 备份 + rename 原子写入，主文件损坏自动从备份恢复，字符串存档空文件同样回退备份",
-    "所有网络模块共享同一个 OkHttp 连接池与线程调度（连接池 128 / 8 分钟保活），Modrinth、加载器、微软登录、更新器不再各自新建客户端",
-    "设置保存 160ms 防抖合并写盘，退出或进入游戏前强制 flush，onDestroy 兜底保存；版本列表与图标缓存落盘，图标按需 4 路并发加载并带 5 分钟失败冷却",
-    "内容搜索加 280ms 防抖，共享目录迁移单飞保护；NativeBundle 严格校验全部必需 .so、libGL.so.1 与 15 个 LWJGL jar 均非空，并加同步锁防并发解压",
-    "界面与省电：非首页 Aurora 背景改静态不重绘；只有任务运行中且开启保持亮屏才常亮；返回键非首页回首页、首页双击退出；更新弹窗与启动页支持返回键关闭",
-    "全量 41 个套件 / 236 例测试全部通过；版本 2.9.29 / versionCode 57，可直接覆盖安装，发布后检测通道立刻可见"
+    "全面 Bug 检测与修复：游戏 HUD 手势改为 try/finally 收尾，切场景或输入法打断时自动释放按键与摇杆，避免卡键",
+    "安装/整合包/加载器更新任务统一异常兜底，写盘失败不再卡在运行中；取消异常单独透传，不覆盖已取消状态",
+    "私有→共享目录迁移补全：libraries、assets、mods、光影、材质包、存档、配置与 options 等全部迁移，只补缺失不覆盖共享目录已有文件",
+    "安全加固：版本/加载器/库/资源索引与 hash 全路径校验；Modrinth 下载同时校验大小、SHA-1、SHA-512 并清理 .part；整合包防 zip-slip、缺 index 报错、client-overrides 正确覆盖",
+    "修复更新器接受无下载地址清单及 APK 文件名越界问题；局域网扫描用 generation 隔离旧线程，修复错误回调收不到；联机 IPv6 严格校验",
+    "运行时 tar/zip 解压防 ../ 与符号链接逃逸；内核运行快照原子写且退出状态不被迟到心跳覆盖；离线头像严格校验 UUID；下载页空状态与内容详情 slug/重复点击修复",
+    "全量 42 个套件 / 247 例测试全部通过；版本 2.9.30 / versionCode 58，可直接覆盖安装，发布后检测通道立刻可见"
   ],
-  "apkUrl": "https://aka.doubaocdn.com/s/f80NbZpccU",
-  "sha256": "ffdf95ec1456bb557c905d99e72b9c9e7dbf48147625d663916da531a305db74",
-  "sizeBytes": 67123554,
+  "apkUrl": "https://aka.doubaocdn.com/s/AmaoPVFul5",
+  "sha256": "300a75dec315270bf54f0186eac3121bc67ea2cd05adec636844bd2b7705e9f6",
+  "sizeBytes": 67143190,
   "force": false
 }
