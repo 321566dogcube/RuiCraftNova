@@ -1,18 +1,18 @@
 {
-  "versionName": "3.0.3",
-  "versionCode": 62,
+  "versionName": "3.1.0",
+  "versionCode": 63,
   "publishedAt": "2026-12-22",
   "notes": [
-    "修复「所有游戏版本都打不开了」：资产索引不再每次启动整份 JSON 反序列化，现代版本轻量文本判定旧布局，避免拖慢启动或压垮内核进程",
-    "内置 Java 8 运行时自愈升级：按安装版本号生成守卫标记，残缺或被中断的运行时自动重新解压；重建失败不落守卫，下次继续自愈",
-    "运行时启动失败（-10/-11/-12）自动重建运行时并重试一次",
-    "正版账号令牌过期且续期失败时，本次自动以离线身份启动，不再卡死全部版本，也不覆盖已保存账号",
-    "所有版本增加游戏日志首帧兜底，游戏已启动即收起启动动画",
-    "修复 SDL3 输入桥原生锁存缺陷，26.3+ 的 SDL 输入恢复可用",
-    "版本 3.0.3 / versionCode 62，可直接覆盖安装；新增 4 个启动恢复与运行时自愈用例，全量 45 套件 / 258 用例全部通过，发布后检测通道立刻可见"
+    "Nova Matrix 引擎矩阵：统一版本画像、QuickPlay 联机协议、classpath 去重与运行时自愈判定",
+    "修复 1.20 及以上版本联机直连仍使用已移除的 --server/--port 参数问题，自动改用 --quickPlayMultiplayer；旧版本继续使用原协议",
+    "classpath 按 Maven group/artifact/classifier 去重，避免加载器与原版重复库、旧类覆盖新类和额外类扫描开销",
+    "Java 17/21/25 运行时损坏或核心库加载失败时，自动清理并重新下载修复后重试，不再只支持 Java 8 自愈",
+    "版本 JSON 被 features 规则包裹的 QuickPlay 参数也能识别，加载器版本会继承父版本能力",
+    "保留 3.0.3 全版本启动恢复：资产索引轻量判定、Java 8 守卫自愈、正版令牌失败离线回退、首帧日志兜底和 SDL3 输入修复",
+    "版本 3.1.0 / versionCode 63，可直接覆盖安装；新增 5 个引擎矩阵用例，全量 46 套件 / 263 用例全部通过"
   ],
-  "apkUrl": "https://aka.doubaocdn.com/s/NN8PHTrn3f",
-  "sha256": "6adffede96ada281e26d4a1cba517ad5a36624e7063039cd17375f6ed12ff681",
-  "sizeBytes": 114070095,
+  "apkUrl": "https://aka.doubaocdn.com/s/twaQOajGFh",
+  "sha256": "b4b92f82b53c0195ea593983e0f908f8703f6aeb3458e574ab170029b081c238",
+  "sizeBytes": 114076779,
   "force": false
 }
