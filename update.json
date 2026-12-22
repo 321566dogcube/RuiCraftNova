@@ -1,18 +1,16 @@
 {
-  "versionName": "3.1.0",
-  "versionCode": 63,
+  "versionName": "3.1.1",
+  "versionCode": 64,
   "publishedAt": "2026-12-22",
   "notes": [
-    "Nova Matrix 引擎矩阵：统一版本画像、QuickPlay 联机协议、classpath 去重与运行时自愈判定",
-    "修复 1.20 及以上版本联机直连仍使用已移除的 --server/--port 参数问题，自动改用 --quickPlayMultiplayer；旧版本继续使用原协议",
-    "classpath 按 Maven group/artifact/classifier 去重，避免加载器与原版重复库、旧类覆盖新类和额外类扫描开销",
-    "Java 17/21/25 运行时损坏或核心库加载失败时，自动清理并重新下载修复后重试，不再只支持 Java 8 自愈",
-    "版本 JSON 被 features 规则包裹的 QuickPlay 参数也能识别，加载器版本会继承父版本能力",
-    "保留 3.0.3 全版本启动恢复：资产索引轻量判定、Java 8 守卫自愈、正版令牌失败离线回退、首帧日志兜底和 SDL3 输入修复",
-    "版本 3.1.0 / versionCode 63，可直接覆盖安装；新增 5 个引擎矩阵用例，全量 46 套件 / 263 用例全部通过"
+    "新增 debug ADB 直启内核入口，电脑连接手机后可按版本号直接复现启动问题，无需在启动器内手动点击",
+    "新增 Windows/macOS/Linux 真机冒烟脚本，自动授权、安装、启动指定版本并导出 logcat、内存、gfxinfo、引擎日志和崩溃报告",
+    "保留 Nova Matrix 全版本画像、QuickPlay 参数、classpath 去重、Java 17/21/25 运行时自愈和 3.0.3 启动恢复",
+    "全量 47 套件 / 264 个单元测试通过，APK 签名与历史版本一致，CDN 回读 SHA-256 校验通过",
+    "本版本仍需 ARM64 真机日志验证实际进世界与 FPS；规划层基准不代表游戏内帧率"
   ],
-  "apkUrl": "https://aka.doubaocdn.com/s/twaQOajGFh",
-  "sha256": "b4b92f82b53c0195ea593983e0f908f8703f6aeb3458e574ab170029b081c238",
-  "sizeBytes": 114076779,
+  "apkUrl": "https://aka.doubaocdn.com/s/0IxX38wRXr",
+  "sha256": "8651f7f1dfcf354701f9537fa042a5d0969fd9aa944b32d688860fa2a140a3d4",
+  "sizeBytes": 114076783,
   "force": false
 }
