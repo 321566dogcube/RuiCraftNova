@@ -1,16 +1,17 @@
 {
-  "versionName": "3.1.1",
-  "versionCode": 64,
-  "publishedAt": "2026-12-22",
+  "versionName": "3.1.2",
+  "versionCode": 65,
+  "publishedAt": "2026-12-23",
   "notes": [
-    "新增 debug ADB 直启内核入口，电脑连接手机后可按版本号直接复现启动问题，无需在启动器内手动点击",
-    "新增 Windows/macOS/Linux 真机冒烟脚本，自动授权、安装、启动指定版本并导出 logcat、内存、gfxinfo、引擎日志和崩溃报告",
-    "保留 Nova Matrix 全版本画像、QuickPlay 参数、classpath 去重、Java 17/21/25 运行时自愈和 3.0.3 启动恢复",
-    "全量 47 套件 / 264 个单元测试通过，APK 签名与历史版本一致，CDN 回读 SHA-256 校验通过",
-    "本版本仍需 ARM64 真机日志验证实际进世界与 FPS；规划层基准不代表游戏内帧率"
+    "修复 Java 8 扩展包和 JCE 加密策略文件损坏、截断或旧残留导致的启动失败，启动时按 SHA-256 校验并自动重新解包",
+    "JVM 增加 /dev/urandom 熵源参数，降低正版登录鉴权和 SSLContext 初始化卡住或异常的概率",
+    "ADB 直启诊断脚本升级到 3.1.2，新增 JVM 崩溃日志与系统 dropbox 现场收集",
+    "保留 Nova Matrix 全版本画像、QuickPlay、classpath 去重、多 Java 运行时和历史启动自愈能力",
+    "相关运行时完整性、引擎矩阵和高版本运行时测试通过，APK 签名与历史版本一致，CDN 回读 SHA-256 校验通过",
+    "云端无 ARM64 真机，若仍发生原生闪退，请使用 ADB 脚本回传 engine-native、logcat、dropbox 和 crash-report"
   ],
-  "apkUrl": "https://aka.doubaocdn.com/s/0IxX38wRXr",
-  "sha256": "8651f7f1dfcf354701f9537fa042a5d0969fd9aa944b32d688860fa2a140a3d4",
-  "sizeBytes": 114076783,
+  "apkUrl": "https://aka.doubaocdn.com/s/ir2jH4Pvb9",
+  "sha256": "a8fff1430cb1c134a18b3404e8e840470d58a00469045b3617d91ed90f8f0168",
+  "sizeBytes": 114078635,
   "force": false
 }
