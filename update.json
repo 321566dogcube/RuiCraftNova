@@ -1,17 +1,17 @@
 {
-  "versionName": "3.1.2",
-  "versionCode": 65,
+  "versionName": "3.2.0",
+  "versionCode": 66,
   "publishedAt": "2026-12-23",
   "notes": [
-    "修复 Java 8 扩展包和 JCE 加密策略文件损坏、截断或旧残留导致的启动失败，启动时按 SHA-256 校验并自动重新解包",
-    "JVM 增加 /dev/urandom 熵源参数，降低正版登录鉴权和 SSLContext 初始化卡住或异常的概率",
-    "ADB 直启诊断脚本升级到 3.1.2，新增 JVM 崩溃日志与系统 dropbox 现场收集",
-    "保留 Nova Matrix 全版本画像、QuickPlay、classpath 去重、多 Java 运行时和历史启动自愈能力",
-    "相关运行时完整性、引擎矩阵和高版本运行时测试通过，APK 签名与历史版本一致，CDN 回读 SHA-256 校验通过",
-    "云端无 ARM64 真机，若仍发生原生闪退，请使用 ADB 脚本回传 engine-native、logcat、dropbox 和 crash-report"
+    "新增 Nova Client 全局游戏覆盖层：玻璃质感顶部导航、控制面板、版本标识和账号胶囊",
+    "游戏内显示 FPS、帧耗时、内存、运行时长和性能模式芯片，内置聊天、F3、截图、视角、背包等快捷操作",
+    "按菜单、世界和聊天界面自动切换组件，输入法展开时不额外顶起游戏按钮",
+    "界面模块和性能模式支持本地开关与持久化，保留红魔风游戏助手和全部启动修复能力",
+    "23 项启动规划/内核/运行时测试与设置 Compose 测试通过，APK 签名一致且 CDN 哈希回读成功",
+    "本版本为 Android 覆盖层实现，未注入第三方客户端商标或专有素材；真机布局仍需连接手机微调"
   ],
-  "apkUrl": "https://aka.doubaocdn.com/s/ir2jH4Pvb9",
-  "sha256": "a8fff1430cb1c134a18b3404e8e840470d58a00469045b3617d91ed90f8f0168",
-  "sizeBytes": 114078635,
+  "apkUrl": "https://aka.doubaocdn.com/s/DoLTsUjtsL",
+  "sha256": "48be06bdb3d4fa5f4caed913a55fe3d99d598c43c6addd056c4a8f40626beeba",
+  "sizeBytes": 114475320,
   "force": false
 }
