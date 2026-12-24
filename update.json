@@ -1,17 +1,15 @@
 {
-  "versionName": "3.2.0",
-  "versionCode": 66,
-  "publishedAt": "2026-12-23",
+  "versionName": "3.2.1",
+  "versionCode": 67,
+  "publishedAt": "2026-12-24",
   "notes": [
-    "新增 Nova Client 全局游戏覆盖层：玻璃质感顶部导航、控制面板、版本标识和账号胶囊",
-    "游戏内显示 FPS、帧耗时、内存、运行时长和性能模式芯片，内置聊天、F3、截图、视角、背包等快捷操作",
-    "按菜单、世界和聊天界面自动切换组件，输入法展开时不额外顶起游戏按钮",
-    "界面模块和性能模式支持本地开关与持久化，保留红魔风游戏助手和全部启动修复能力",
-    "23 项启动规划/内核/运行时测试与设置 Compose 测试通过，APK 签名一致且 CDN 哈希回读成功",
-    "本版本为 Android 覆盖层实现，未注入第三方客户端商标或专有素材；真机布局仍需连接手机微调"
+    "修复 Minecraft 1.21.11 等高版本注册窗口回调时可能发生的启动崩溃",
+    "补齐 GLFW Iconify、Maximize、Drop、Joystick、Monitor、Error 回调的旧指针返回 ABI，并加入回归测试",
+    "ARM64 真机已验证 1.21.11/Java 21 可进入主菜单、加载存档并显示游戏内 HUD",
+    "保留 Nova Client 全局覆盖层、红魔风游戏助手、触控布局、模组资源中心和多版本启动能力"
   ],
-  "apkUrl": "https://aka.doubaocdn.com/s/DoLTsUjtsL",
-  "sha256": "48be06bdb3d4fa5f4caed913a55fe3d99d598c43c6addd056c4a8f40626beeba",
-  "sizeBytes": 114475320,
+  "apkUrl": "https://aka.doubaocdn.com/s/q1ofrvKXuP",
+  "sha256": "2617a67de076b49247c2c67b00ec9bc601e21092351642e7530dfa5673e8705c",
+  "sizeBytes": 114151411,
   "force": false
 }
