@@ -1,16 +1,16 @@
 {
-  "versionName": "3.2.6",
-  "versionCode": 72,
+  "versionName": "3.2.7",
+  "versionCode": 73,
   "publishedAt": "2026-12-25",
   "notes": [
-    "缩小游戏内摇杆、攻击、放置、跳跃、潜行、疾跑、聊天和快捷键按钮，减少遮挡并优化横屏观感",
-    "游戏内按键改为更克制的半透明玻璃质感，按下和锁定状态更清晰",
-    "聊天输入条、F3 调试芯片和快捷栏按钮同步紧凑化",
-    "改进不同 Java 版本切换时的旧内核进程清理，降低同一进程复用导致的启动失败概率",
-    "保留 Android 16 旧版 JVM 指针标签兼容修复、SDL3 兼容桥、游戏助手、模组资源中心和正版登录能力"
+    "更新包下载前自动清理历史 APK 和中断临时文件，减少重复占用存储空间",
+    "存储空间不足、安装包校验失败和网络中断分别给出明确提示，不再统一误报为网络失败",
+    "切换 Java 运行时前增加内核进程身份校验，避免 PID 复用时误结束其他应用进程",
+    "保留 3.2.6 的紧凑游戏内 HUD、聊天/F3/快捷键样式、Java 运行时切换清理和 Android 16 兼容修复",
+    "保留 SDL3 兼容桥、游戏助手、模组/光影/整合包中心、正版登录、联机和高版本运行时能力"
   ],
-  "apkUrl": "https://aka.doubaocdn.com/s/42JRmj1DOz",
-  "sha256": "51f5f3ddf6f4fdab8bd500b3b77f7bc6ec5907e77aae9a06ecc4f48b6c21cdcd",
-  "sizeBytes": 119097685,
+  "apkUrl": "https://aka.doubaocdn.com/s/VQDLXRrLMn",
+  "sha256": "96832aba03a0cd53a25bd7f419c74f91db5cd6ef7c788d351f0b7f22b62c5b57",
+  "sizeBytes": 119101605,
   "force": false
 }
