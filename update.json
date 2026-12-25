@@ -1,15 +1,16 @@
 {
-  "versionName": "3.2.4",
-  "versionCode": 70,
+  "versionName": "3.2.6",
+  "versionCode": 72,
   "publishedAt": "2026-12-25",
   "notes": [
-    "修复 Android 16/ColorOS 新真机启动 Minecraft 1.16.x 等旧版本时 JVM 在创建阶段原生崩溃的问题",
-    "关闭应用原生堆指针标签对旧版 JDK 8 AArch64 地址重定位的干扰，避免 Field too big for insn 中止",
-    "realme RMX3841/Android 16 真机已验证：普通启动器点击开始游戏可进入 1.16.1 主菜单并创建进入生存世界",
-    "保留 3.2.3 的 SDL3 多窗口兼容桥、游戏助手、触控 HUD、模组资源中心、正版登录和多 Java 运行时能力"
+    "缩小游戏内摇杆、攻击、放置、跳跃、潜行、疾跑、聊天和快捷键按钮，减少遮挡并优化横屏观感",
+    "游戏内按键改为更克制的半透明玻璃质感，按下和锁定状态更清晰",
+    "聊天输入条、F3 调试芯片和快捷栏按钮同步紧凑化",
+    "改进不同 Java 版本切换时的旧内核进程清理，降低同一进程复用导致的启动失败概率",
+    "保留 Android 16 旧版 JVM 指针标签兼容修复、SDL3 兼容桥、游戏助手、模组资源中心和正版登录能力"
   ],
-  "apkUrl": "https://aka.doubaocdn.com/s/0M2vnRZvKq",
-  "sha256": "2de4b9b6e5dc109c6ab46e90a61233244da53135dd2c584002dc56fc0a2a3a7f",
-  "sizeBytes": 119093061,
+  "apkUrl": "https://aka.doubaocdn.com/s/42JRmj1DOz",
+  "sha256": "51f5f3ddf6f4fdab8bd500b3b77f7bc6ec5907e77aae9a06ecc4f48b6c21cdcd",
+  "sizeBytes": 119097685,
   "force": false
 }
