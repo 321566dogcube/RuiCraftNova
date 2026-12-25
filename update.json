@@ -1,15 +1,15 @@
 {
-  "versionName": "3.2.1",
-  "versionCode": 67,
-  "publishedAt": "2026-12-24",
+  "versionName": "3.2.4",
+  "versionCode": 70,
+  "publishedAt": "2026-12-25",
   "notes": [
-    "修复 Minecraft 1.21.11 等高版本注册窗口回调时可能发生的启动崩溃",
-    "补齐 GLFW Iconify、Maximize、Drop、Joystick、Monitor、Error 回调的旧指针返回 ABI，并加入回归测试",
-    "ARM64 真机已验证 1.21.11/Java 21 可进入主菜单、加载存档并显示游戏内 HUD",
-    "保留 Nova Client 全局覆盖层、红魔风游戏助手、触控布局、模组资源中心和多版本启动能力"
+    "修复 Android 16/ColorOS 新真机启动 Minecraft 1.16.x 等旧版本时 JVM 在创建阶段原生崩溃的问题",
+    "关闭应用原生堆指针标签对旧版 JDK 8 AArch64 地址重定位的干扰，避免 Field too big for insn 中止",
+    "realme RMX3841/Android 16 真机已验证：普通启动器点击开始游戏可进入 1.16.1 主菜单并创建进入生存世界",
+    "保留 3.2.3 的 SDL3 多窗口兼容桥、游戏助手、触控 HUD、模组资源中心、正版登录和多 Java 运行时能力"
   ],
-  "apkUrl": "https://aka.doubaocdn.com/s/q1ofrvKXuP",
-  "sha256": "2617a67de076b49247c2c67b00ec9bc601e21092351642e7530dfa5673e8705c",
-  "sizeBytes": 114151411,
+  "apkUrl": "https://aka.doubaocdn.com/s/0M2vnRZvKq",
+  "sha256": "2de4b9b6e5dc109c6ab46e90a61233244da53135dd2c584002dc56fc0a2a3a7f",
+  "sizeBytes": 119093061,
   "force": false
 }
