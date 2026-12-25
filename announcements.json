@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "announcements": [
+    {
+      "id": "release-3.2.8-74",
+      "type": "update",
+      "title": "锐创 Nova 3.2.8 已发布：更新公告中心上线",
+      "summary": "新增远程公告、历史公告、未读角标和重要公告弹窗，版本动态不会再错过。",
+      "body": [
+        "3.2.8 完善了更新公告系统：启动器可以从官方发布通道获取版本更新、新功能、活动和维护通知。",
+        "- 重要公告可在启动后自动弹出，已读公告不会重复打扰",
+        "- 设置 → 关于中新增「更新公告」入口和未读数量角标",
+        "- 公告中心支持历史列表、详情页、版本标签、正文条目和快捷操作",
+        "- 公告按应用版本过滤，低版本不会看到不适用的更新内容",
+        "- 保留 3.2.7 的更新包清理、存储空间提示和 Java 运行时切换保护"
+      ],
+      "versionName": "3.2.8",
+      "versionCode": 74,
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "order": 100,
+      "active": true,
+      "important": true,
+      "popup": true,
+      "dismissible": true,
+      "actionType": "update",
+      "actionLabel": "检查更新",
+      "tags": ["新版本", "公告系统"]
+    },
+    {
+      "id": "release-3.2.7-73",
+      "type": "update",
+      "title": "锐创 Nova 3.2.7 稳定性优化",
+      "summary": "优化更新包存储清理、失败原因提示和 Java 运行时切换安全性。",
+      "body": [
+        "3.2.7 主要修复更新与运行时切换链路中的稳定性问题。",
+        "- 下载更新前自动清理历史 APK 和中断临时文件",
+        "- 区分存储空间不足、安装包校验失败和网络错误",
+        "- 切换 Java 版本前校验内核进程身份，降低 PID 复用误操作风险",
+        "- 保留紧凑游戏内 HUD、聊天/F3/快捷键样式和 Android 16 兼容修复"
+      ],
+      "versionName": "3.2.7",
+      "versionCode": 73,
+      "publishedAt": "2026-12-25",
+      "order": 90,
+      "active": true,
+      "important": false,
+      "popup": false,
+      "dismissible": true,
+      "actionType": "none",
+      "tags": ["稳定性"]
+    },
+    {
+      "id": "hud-compact-3.2.6-72",
+      "type": "feature",
+      "title": "游戏内触控按键紧凑化",
+      "summary": "摇杆、动作键、聊天栏和快捷栏整体缩小，横屏视野更干净。",
+      "body": [
+        "3.2.6 对游戏内 HUD 进行了系统级紧凑化和视觉统一。",
+        "- 缩小摇杆、跳跃、攻击、放置、疾跑、潜行和功能按钮",
+        "- 改为更克制的半透明玻璃质感，按下和锁定状态更明确",
+        "- 聊天输入条、F3 芯片、F1/F2/F5/Q 和快捷栏按钮同步优化",
+        "- 按钮位置仍可在 HUD 自定义布局中拖动调整"
+      ],
+      "versionName": "3.2.6",
+      "versionCode": 72,
+      "publishedAt": "2026-12-25",
+      "order": 80,
+      "active": true,
+      "important": false,
+      "popup": false,
+      "dismissible": true,
+      "actionType": "none",
+      "tags": ["HUD", "触控"]
+    }
+  ]
+}
